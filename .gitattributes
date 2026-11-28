@@ -1,0 +1,5 @@
+# Keep LF line endings in the repo on every platform; fonts and WASM are binary
+* text=auto eol=lf
+*.ttf binary
+*.otf binary
+*.wasm binary

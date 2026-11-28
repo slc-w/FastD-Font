@@ -1,0 +1,7 @@
+Reading long passages becomes noticeably smoother when your eyes can lock onto the start of every word without losing the natural rhythm of the page.
+
+FastD Font pairs OpenType contextual alternates (calt) with vector-dithered letter tails. The opening letters of each word stay crisp and solid to anchor your fixation point, while the remaining letters soften into a geometric screen that lightens the page.
+
+Because every dithered glyph is compiled into real vector outlines inside a standard .OTF font file, it works anywhere OpenType contextual alternates are supported: e-ink readers, browsers, code editors, and desktop writing apps.
+
+Change the pattern, coverage or word-start weight above and both columns update. Scroll either column—they stay locked together so you can compare the original typography line by line.

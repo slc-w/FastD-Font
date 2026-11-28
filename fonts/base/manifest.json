@@ -1,0 +1,50 @@
+[
+  {
+    "id": "inter",
+    "name": "Inter",
+    "category": "Sans-serif",
+    "license": "SIL OFL 1.1",
+    "regular": "./fonts/base/inter/Inter-Regular.ttf",
+    "description": "Clean open-source sans-serif designed for high legibility on screens."
+  },
+  {
+    "id": "opendyslexic",
+    "name": "OpenDyslexic",
+    "category": "Dyslexia-friendly",
+    "license": "SIL OFL 1.1",
+    "regular": "./fonts/base/opendyslexic/OpenDyslexic-Regular.otf",
+    "description": "Heavy-bottomed open-source typeface designed to increase readability for dyslexic readers."
+  },
+  {
+    "id": "jetbrains-mono",
+    "name": "JetBrains Mono",
+    "category": "Monospace",
+    "license": "SIL OFL 1.1",
+    "regular": "./fonts/base/jetbrains-mono/JetBrainsMono-Regular.ttf",
+    "description": "Open-source developer monospace font with strict fixed-width advance metrics."
+  },
+  {
+    "id": "fira-code",
+    "name": "Fira Code",
+    "category": "Monospace",
+    "license": "SIL OFL 1.1",
+    "regular": "./fonts/base/fira-code/FiraCode-Regular.ttf",
+    "description": "Open-source programming monospace font with clean geometric proportions."
+  },
+  {
+    "id": "merriweather",
+    "name": "Merriweather",
+    "category": "Serif",
+    "license": "SIL OFL 1.1",
+    "regular": "./fonts/base/merriweather/Merriweather-Regular.ttf",
+    "description": "Screen-optimized serif with tall x-height and sturdy strokes that hold dithering cleanly."
+  },
+  {
+    "id": "tinos",
+    "name": "Tinos",
+    "category": "Serif",
+    "license": "SIL OFL 1.1",
+    "regular": "./fonts/base/tinos/Tinos-Regular.ttf",
+    "description": "Metric-compatible Times-style open-source serif for editorial and academic reading."
+  }
+]

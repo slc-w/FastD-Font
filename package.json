@@ -1,0 +1,24 @@
+{
+  "name": "fastd-font",
+  "version": "1.0.0",
+  "description": "Client-side web app that turns any font into a FastD Font: solid word starts, vector-dithered word tails, OpenType calt.",
+  "homepage": "https://slc-w.github.io/FastD-Font/",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/slc-w/FastD-Font.git"
+  },
+  "bugs": {
+    "url": "https://github.com/slc-w/FastD-Font/issues"
+  },
+  "private": true,
+  "license": "Apache-2.0",
+  "type": "module",
+  "scripts": {
+    "start": "node scripts/serve.mjs",
+    "test": "node tests/test-engine.mjs",
+    "test:all": "node tests/test-all-methods.mjs"
+  },
+  "engines": {
+    "node": ">=20.11"
+  }
+}
