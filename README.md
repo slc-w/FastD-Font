@@ -2,6 +2,8 @@
 
 **[👉 Open FastD Font →](https://slc-w.github.io/FastD-Font/)**
 
+<p align="center"><img src="screenshots/customize-dark.png" alt="FastD Font: the word “extraordinarily” with a solid start and a dotted tail, above the six settings" width="100%"></p>
+
 **FastD Font helps you read faster.** It keeps the **start of every word solid** and draws the **rest of the word with a fine vector dither pattern**, so your eye jumps from word start to word start while the lighter tails keep the page calm, especially on e-ink.
 
 **The name:** the *D* stands for two things.
@@ -10,6 +12,11 @@
 - **Dithering**, the technique that lightens the word tails.
 
 **Why dithering?** Platforms like the Kindle and the Codex desktop app only let you change the font. You can't style parts of words, change colours or add plug-ins. So the effect has to live inside the font file itself, and dithering does that: it makes the tails lighter using patterns, so it works wherever you can pick a font, including black-and-white e-ink.
+
+<p align="center">
+  <img src="screenshots/kindle.jpg" alt="A page of Moby-Dick on a Kindle, set in a FastD font: solid word starts, dotted word tails" width="60%">
+  <br><sub><i>Moby-Dick</i> on a Kindle in <code>FastD Inter MBold25C</code>. Up close the tails are dots; at reading distance they just look lighter.</sub>
+</p>
 
 > **⚠️ Important: Please read the [Licence](#licence) section before you share a font you made.** Every font you make keeps its base font's licence.
 
@@ -24,15 +31,46 @@ Open **[https://slc-w.github.io/FastD-Font/](https://slc-w.github.io/FastD-Font/
 3. **Check it** side by side with the original, in the sample texts or your own.
 4. **Export .otf.**
 
+![The same paragraph in Inter and in FastD Inter, side by side](screenshots/side-by-side.png)
+
 Fonts are named after their settings: `FastD Fira Code MReg20F` = **M**edium word start, **Reg**ular weight, **20**% coverage, **F**ine pitch.
 
 ## 📖 Using FastD Fonts
+The solid word starts use the OpenType feature *contextual alternates* (`calt`). If every letter looks dithered, the app or device isn't applying it.
+Tests on devices, app or formats are welcomed via [issues](https://github.com/slc-w/FastD-Font/issues).
 
-**💻 Codex desktop app**: install the `.otf`, then open **Settings → Appearance** and set **Code font** to your font, for example `FastD Fira Code MReg20F`. Codex uses the code font for code, the review pane and its built-in terminal, so start from a monospaced base font (Fira Code or JetBrains Mono).
+### **AI desktop apps and ADE**: 
+Codex Desktop as example
+1. Install the `.otf` on your computer.
+2. Open **Settings → Appearance**.
+3. Set **Code font** or **Interface font** to your font.
 
-**📚 Kindle**: connect the Kindle by USB, copy the `.otf` into the **`fonts`** folder on its drive, eject it, then choose the font in a book under **Aa → Font**. Restart the Kindle if the font doesn't appear. A *Coarse* pitch reads best on e-ink.
+#### Tested apps
 
-The solid word starts use the OpenType feature *contextual alternates* (`calt`). If every letter looks dithered, the app or device isn't applying it. Amazon doesn't document Kindle support, so check on your device.
+| App | Version | Result |
+|---|---|:---:|
+| Codex desktop | 26.1120.41243 | ✅ |
+| Claude desktop | 6.28899.6 | ❌ no import fonts |
+| Antigravity Desktop | 2.34.0 | ❌ no import fonts |
+| T3 Code | 0.1.11 | ✅ |
+| Herdr app | 0.1.18 | ❌ all dithered  |
+
+
+### **Kindle**: 
+
+1. Connect the Kindle to your computer by USB.
+2. Copy the `.otf` into the **`fonts`** folder on its drive.
+3. Eject the Kindle.
+4. Open a book (KFX format, see [Test results](#test-results)) and choose the font under **Aa → Font**.
+
+Restart the Kindle if the font doesn't appear. A *Coarse* pitch reads best on e-ink.
+
+#### Test devices
+
+| Device  | Firmware | KFX | EPUB | AZW3 | MOBI | TXT |
+|---|---|:---:|:---:|:---:|:---:|:---:|
+| Kindle Paperwhite 3 | stock 5.16.2.1.1 | ✅ | untested | ❌ | ❌ | ❌ |
+
 
 ## Licence
 
